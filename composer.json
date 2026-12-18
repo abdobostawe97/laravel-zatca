@@ -1,0 +1,53 @@
+{
+    "name": "abdobostawe/laravel-zatca",
+    "description": "ZATCA (Saudi Arabia) Phase 1 e-invoicing for Laravel: UBL 2.1 simplified tax invoices with the TLV base64 QR code.",
+    "keywords": [
+        "zatca",
+        "fatoora",
+        "e-invoicing",
+        "saudi-arabia",
+        "vat",
+        "ubl",
+        "qr-code",
+        "laravel"
+    ],
+    "license": "MIT",
+    "type": "library",
+    "require": {
+        "php": "^8.1",
+        "ext-dom": "*",
+        "ext-libxml": "*",
+        "illuminate/console": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5|^11.0",
+        "illuminate/container": "^10.0|^11.0|^12.0",
+        "illuminate/contracts": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zatca\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Zatca\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Zatca\\ZatcaServiceProvider"
+            ],
+            "aliases": {
+                "Zatca": "Zatca\\Facades\\Zatca"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
